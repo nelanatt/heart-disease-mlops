@@ -39,7 +39,6 @@ def test_prediction_returns_tuple(model):
 
 def test_prediction_confidence_sum(model):
     """Test that probabilities for both classes sum to 1."""
-    import joblib
     import pandas as pd
     from src.predict import FEATURE_COLUMNS
 

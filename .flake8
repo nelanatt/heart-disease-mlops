@@ -1,3 +1,4 @@
 [flake8]
 max-line-length = 120
 exclude = .git,__pycache__,mlruns,venv,.ipynb_checkpoints
+extend-ignore = E402
