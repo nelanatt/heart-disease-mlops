@@ -1,0 +1,15 @@
+mlruns/
+models/*.pkl
+models/*.png
+models/*.json
+data/heart.csv
+data/heart_cleaned.csv
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+dist/
+build/
